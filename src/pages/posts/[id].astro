@@ -31,9 +31,7 @@ const anchorStyle =
 >
   <article>
     <header class="mb-8">
-      <h1
-        class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100"
-      >
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100">
         {post.data.title}
       </h1>
       <time
@@ -42,13 +40,11 @@ const anchorStyle =
       >
         {post.data.date.toLocaleDateString("zh-TW")}
       </time>
-      {
-        post.data.description && (
-          <p class="mt-2 text-gray-600 italic dark:text-gray-400">
-            {post.data.description}
-          </p>
-        )
-      }
+      {post.data.description && (
+        <p class="mt-2 text-gray-600 italic dark:text-gray-400">
+          {post.data.description}
+        </p>
+      )}
       {post.data.image && (
         <img
           src={post.data.image}
@@ -62,23 +58,19 @@ const anchorStyle =
     </div>
   </article>
   <div class="mt-8 flex justify-between">
-    {
-      prevPost ? (
-        <a href={`/posts/${prevPost.id}`} class={anchorStyle}>
-          &larr; prev
-        </a>
-      ) : (
-        <span />
-      )
-    }
-    {
-      nextPost ? (
-        <a href={`/posts/${nextPost.id}`} class={anchorStyle}>
-          next &rarr;
-        </a>
-      ) : (
-        <span />
-      )
-    }
+    {prevPost ? (
+      <a href={`/posts/${prevPost.id}`} class={anchorStyle}>
+        &larr; prev
+      </a>
+    ) : (
+      <span />
+    )}
+    {nextPost ? (
+      <a href={`/posts/${nextPost.id}`} class={anchorStyle}>
+        next &rarr;
+      </a>
+    ) : (
+      <span />
+    )}
   </div>
 </Layout>
