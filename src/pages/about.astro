@@ -36,17 +36,15 @@ const profileArray = [
     <Content />
   </article>
   <div class="flex gap-2 text-gray-500 dark:text-gray-400">
-    {
-      profileArray.map((profile) => (
-        <a
-          href={profile.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={profile.name}
-        >
-          <Icon name={profile.icon} class="size-6" />
-        </a>
-      ))
-    }
+    {profileArray.map((profile) => (
+      <a
+        href={profile.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={profile.name}
+      >
+        <Icon name={profile.icon} class="size-6" />
+      </a>
+    ))}
   </div>
 </Layout>
